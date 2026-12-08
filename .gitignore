@@ -3,3 +3,4 @@
 .claude/
 *.iml
 .DS_Store
+dist/
